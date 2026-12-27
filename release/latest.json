@@ -1,23 +1,90 @@
 {
-  "versionName": "2.0.0",
-  "buildNumber": 22,
-  "fileSize": 107987064,
-  "publishedAt": "2026-12-25T20:22:00+08:00",
-  "changelog": "全新晨雾磨砂视觉：主题氛围底、真实背景模糊的透光卡片、柔光描边与按钮、图标底座、底部导航统一升级，随六套主题及明暗模式自然变化。\n应用图标换新：采用手绘校园拱门与学习、日历、电费、通知等校园服务图谱；保留湖理通名称、包名与固定发布签名。\n桌面小组件去除旧渐变底图、磨砂位图和行底色，改为通透无底图显示，文字与圆点仍随 App 当前主题及明暗模式变色。\n保留全部校园功能与更新校验，并补充材质、旧存档迁移及组件资源回归测试。",
-  "fullHistory": "2.0.0\n晨雾玻璃视觉升级：主题氛围、真实背景模糊卡片与柔光按钮；换用新绘制拱门服务图谱图标；桌面组件去除全部底图，仅保留主题文字配色。\n1.12.0\n接入 GitHub Releases 启动自动检查与手动更新，沿用多源回退、SHA-256 校验和系统安装确认。\n1.11.0\n新增离线手绘校园地图与通知精确提醒、更多提前档位；应用图标换为指定参考图。\n1.10.0\n纯 UI 与视觉层级改版：首页、课表周边、个人与设置、导入/反馈/更新等统一设计语言并精简重复文案，业务与数据逻辑未改。\n1.9.1\n首页电费板块移到快捷入口上方；隐藏电费高级设置，保留账号登录与查询逻辑。\n1.9.0\n改名湖理通与原创拱门楼宇图标；桌面组件磨砂主题联动；首页直接查电费并移除演示功能。\n1.8.4\n按本人账号实网实测修正宿舍目录层级为0/1/2，费用查询保持level3；楼栋扁平列表不提交校区，房间按楼栋编号读取；新增真实接口形状回归，修复无法选到具体房间。\n1.8.3\n电费绑定隐藏校区步骤，自动加载并按校区上下文合并楼栋、选择后加载房间；增强目录业务状态/嵌套结构/备用参数兼容及旧存档迁移。\n1.8.2\n宿舍电费绑定改为校区→楼栋→房间三级级联选择：真实模式登录后读取学校宿舍目录，支持读取我的宿舍自动回填，保留手填兜底、旧存档兼容并优先用所选编号查询。\n1.8.1\n新增宿舍电费只读查询：独立功能模块、真实/Mock适配器、安全存储、手动查询冷却、缓存与分类提示。\n1.8.0\n精简快递快捷入口；清理界面与调试痕迹；启用正式品牌图标；修复深色模式文字对比度；支持多源更新与反馈回退，保留安全下载校验。\n1.7.2\n优化壁纸加载与预览、照片方向校正与主题配色；统一页间过渡、底部导航手势与界面文案；天气到期自动刷新；更新包下载进度、SHA-256 校验与系统安装器衔接。\n1.7.1\n修复自定义壁纸切换时的闪断，支持竖屏实时拖动缩放与裁剪预览；自动校正照片方向。\n1.7.0\n六套内置配色、全局视觉降噪、私有背景与课表壁纸。\n1.6.0\n新增桌面小组件：今日课程与下节课。\n1.5.0\n课表防拥挤、外观密度、备份恢复、ICS 导出与手势增强。",
-  "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
-  "sha256": "a16cba6b6251fe00f42af05a88976f3d95db3b0abbe2b965f384eebada661be2",
-  "forceUpdate": false,
+  "versionName": "2.1.1",
+  "buildNumber": 24,
+  "fileSize": 125338153,
+  "publishedAt": "2026-12-27T21:36:02+08:00",
+  "changelog": "湖理通 2.1.1+24 更新说明\n\n【用水服务修复】\n• 修复饮水区扫描饮水机二维码后无法绑定、提示项目或用户信息为空的问题：扫码会自动切换到设备所属的校园项目，并使用对应的账号与项目上下文。\n• 修复已绑定过项目时，在饮水区扫码提示“用户已绑定项目，无法再绑定”的问题：现在直接切换到设备所属项目，不再重复发起项目绑定。\n• 修复饮水区与淋浴区的设备类型识别：饮水机只在饮水区绑定使用，淋浴水表只在淋浴区绑定使用，避免串区误识别。\n• 修复查询用水状态、关闭阀门时接口请求方式不正确的问题；如账号未关联设备所在校园项目，会给出明确提示。\n\n【更新下载提速】\n• 客户端更新时按手机架构优先下载对应的轻量分包（arm64-v8a / armeabi-v7a / x86_64），减少下载体积。\n• 下载支持多线路并发测速、低速自动换源、断点续传，并在更新页实时显示下载速度。\n• 仍保留支持全部架构的通用安装包，旧版本客户端和不确定架构的设备可正常使用。\n\n【2.1.0 起累积更新】\n• 新增校园用水服务：官方短信验证码登录，扫码或手动输入表号绑定，查看官方用水统计与结算结果。\n• 饮水与淋浴分开绑定、分开保存设备与校园项目，共用同一次官方账号登录，订单、支付与异常互不影响。\n• 淋浴支持通过官方蓝牙水表流程开阀、关阀与上报结算。\n• 首页、生活页与课表改版：无课紧凑展示与明日预告、生活页分段切换、饮水/淋浴二级标签独立、课表更易读，并新增可选“纸质化”外观。\n• 继续保留固定发布签名、包名、本地优先存储与六套主题。",
+  "fullHistory": "2.1.1\n湖理通 2.1.1+24 更新说明 【用水服务修复】 • 修复饮水区扫描饮水机二维码后无法绑定、提示项目或用户信息为空的问题：扫码会自动切换到设备所属的校园项目，并使用对应的账号与项目上下文。 • 修复已绑定过项目时，在饮水区扫码提示“用户已绑定项目，无法再绑定”的问题：现在直接切换到设备所属项目，不再重复发起项目绑定。 • 修复饮水区与淋浴区的设备类型识别：饮水机只在饮水区绑定使用，淋浴水表只在淋浴区绑定使用，避免串区误识别。 • 修复查询用水状态、关闭阀门时接口请求方式不正确的问题；如账号未关联设备所在校园项目，会给出明确提示。 【更新下载提速】 • 客户端更新时按手机架构优先下载对应的轻量分包（arm64-v8a / armeabi-v7a / x86_64），减少下载体积。 • 下载支持多线路并发测速、低速自动换源、断点续传，并在更新页实时显示下载速度。 • 仍保留支持全部架构的通用安装包，旧版本客户端和不确定架构的设备可正常使用。 【2.1.0 起累积更新】 • 新增校园用水服务：官方短信验证码登录，扫码或手动输入表号绑定，查看官方用水统计与结算结果。 • 饮水与淋浴分开绑定、分开保存设备与校园项目，共用同一次官方账号登录，订单、支付与异常互不影响。 • 淋浴支持通过官方蓝牙水表流程开阀、关阀与上报结算。 • 首页、生活页与课表改版：无课紧凑展示与明日预告、生活页分段切换、饮水/淋浴二级标签独立、课表更易读，并新增可选“纸质化”外观。 • 继续保留固定发布签名、包名、本地优先存储与六套主题。\n2.0.0\n晨雾玻璃视觉升级：主题氛围、真实背景模糊卡片与柔光按钮；换用新绘制拱门服务图谱图标；桌面组件去除全部底图，仅保留主题文字配色。\n1.12.0\n接入 GitHub Releases 启动自动检查与手动更新，沿用多源回退、SHA-256 校验和系统安装确认。\n1.11.0\n新增离线手绘校园地图与通知精确提醒、更多提前档位；应用图标换为指定参考图。\n1.10.0\n纯 UI 与视觉层级改版：首页、课表周边、个人与设置、导入/反馈/更新等统一设计语言并精简重复文案，业务与数据逻辑未改。\n1.9.1\n首页电费板块移到快捷入口上方；隐藏电费高级设置，保留账号登录与查询逻辑。\n1.9.0\n改名湖理通与原创拱门楼宇图标；桌面组件磨砂主题联动；首页直接查电费并移除演示功能。\n1.8.4\n按本人账号实网实测修正宿舍目录层级为0/1/2，费用查询保持level3；楼栋扁平列表不提交校区，房间按楼栋编号读取；新增真实接口形状回归，修复无法选到具体房间。\n1.8.3\n电费绑定隐藏校区步骤，自动加载并按校区上下文合并楼栋、选择后加载房间；增强目录业务状态/嵌套结构/备用参数兼容及旧存档迁移。\n1.8.2\n宿舍电费绑定改为校区→楼栋→房间三级级联选择：真实模式登录后读取学校宿舍目录，支持读取我的宿舍自动回填，保留手填兜底、旧存档兼容并优先用所选编号查询。\n1.8.1\n新增宿舍电费只读查询：独立功能模块、真实/Mock适配器、安全存储、手动查询冷却、缓存与分类提示。\n1.8.0\n精简快递快捷入口；清理界面与调试痕迹；启用正式品牌图标；修复深色模式文字对比度；支持多源更新与反馈回退，保留安全下载校验。\n1.7.2\n优化壁纸加载与预览、照片方向校正与主题配色；统一页间过渡、底部导航手势与界面文案；天气到期自动刷新；更新包下载进度、SHA-256 校验与系统安装器衔接。\n1.7.1\n修复自定义壁纸切换时的闪断，支持竖屏实时拖动缩放与裁剪预览；自动校正照片方向。\n1.7.0\n六套内置配色、全局视觉降噪、私有背景与课表壁纸。\n1.6.0\n新增桌面小组件：今日课程与下节课。\n1.5.0\n课表防拥挤、外观密度、备份恢复、ICS 导出与手势增强。",
+  "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
+  "sha256": "1c45863f9189e4a92119676326df149ec11aa6bd6c2633594c0a10bc9bedecad",
+  "forceUpdate": true,
   "minSupportedBuild": 0,
-  "history": [],
+  "history": [
+    {
+      "versionName": "2.0.0",
+      "buildNumber": 22,
+      "fileSize": 107987064,
+      "publishedAt": "2026-12-25T20:22:00+08:00",
+      "changelog": "全新晨雾磨砂视觉：主题氛围底、真实背景模糊的透光卡片、柔光描边与按钮、图标底座、底部导航统一升级，随六套主题及明暗模式自然变化。\n应用图标换新：采用手绘校园拱门与学习、日历、电费、通知等校园服务图谱；保留湖理通名称、包名与固定发布签名。\n桌面小组件去除旧渐变底图、磨砂位图和行底色，改为通透无底图显示，文字与圆点仍随 App 当前主题及明暗模式变色。\n保留全部校园功能与更新校验，并补充材质、旧存档迁移及组件资源回归测试。",
+      "fullHistory": "2.0.0\n晨雾玻璃视觉升级：主题氛围、真实背景模糊卡片与柔光按钮；换用新绘制拱门服务图谱图标；桌面组件去除全部底图，仅保留主题文字配色。\n1.12.0\n接入 GitHub Releases 启动自动检查与手动更新，沿用多源回退、SHA-256 校验和系统安装确认。\n1.11.0\n新增离线手绘校园地图与通知精确提醒、更多提前档位；应用图标换为指定参考图。\n1.10.0\n纯 UI 与视觉层级改版：首页、课表周边、个人与设置、导入/反馈/更新等统一设计语言并精简重复文案，业务与数据逻辑未改。\n1.9.1\n首页电费板块移到快捷入口上方；隐藏电费高级设置，保留账号登录与查询逻辑。\n1.9.0\n改名湖理通与原创拱门楼宇图标；桌面组件磨砂主题联动；首页直接查电费并移除演示功能。\n1.8.4\n按本人账号实网实测修正宿舍目录层级为0/1/2，费用查询保持level3；楼栋扁平列表不提交校区，房间按楼栋编号读取；新增真实接口形状回归，修复无法选到具体房间。\n1.8.3\n电费绑定隐藏校区步骤，自动加载并按校区上下文合并楼栋、选择后加载房间；增强目录业务状态/嵌套结构/备用参数兼容及旧存档迁移。\n1.8.2\n宿舍电费绑定改为校区→楼栋→房间三级级联选择：真实模式登录后读取学校宿舍目录，支持读取我的宿舍自动回填，保留手填兜底、旧存档兼容并优先用所选编号查询。\n1.8.1\n新增宿舍电费只读查询：独立功能模块、真实/Mock适配器、安全存储、手动查询冷却、缓存与分类提示。\n1.8.0\n精简快递快捷入口；清理界面与调试痕迹；启用正式品牌图标；修复深色模式文字对比度；支持多源更新与反馈回退，保留安全下载校验。\n1.7.2\n优化壁纸加载与预览、照片方向校正与主题配色；统一页间过渡、底部导航手势与界面文案；天气到期自动刷新；更新包下载进度、SHA-256 校验与系统安装器衔接。\n1.7.1\n修复自定义壁纸切换时的闪断，支持竖屏实时拖动缩放与裁剪预览；自动校正照片方向。\n1.7.0\n六套内置配色、全局视觉降噪、私有背景与课表壁纸。\n1.6.0\n新增桌面小组件：今日课程与下节课。\n1.5.0\n课表防拥挤、外观密度、备份恢复、ICS 导出与手势增强。",
+      "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
+      "sha256": "a16cba6b6251fe00f42af05a88976f3d95db3b0abbe2b965f384eebada661be2",
+      "forceUpdate": false,
+      "minSupportedBuild": 0,
+      "mirrorUrls": [
+        "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
+        "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk"
+      ]
+    }
+  ],
   "mirrorUrls": [
-    "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
-    "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk"
+    "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
+    "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk"
   ],
-  "apkUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
+  "apkUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
   "mirrors": [
-    "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk",
-    "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.0.0%2B22/qinghe-timetable-2.0.0-release.apk"
+    "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
+    "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk"
   ],
-  "size": 107987064
+  "size": 125338153,
+  "variants": [
+    {
+      "arch": "universal（含 arm64-v8a）",
+      "name": "qinghe-timetable-2.1.1-release.apk",
+      "fileSize": 125338153,
+      "sha256": "1c45863f9189e4a92119676326df149ec11aa6bd6c2633594c0a10bc9bedecad",
+      "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
+      "primary": true,
+      "mirrorUrls": [
+        "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk",
+        "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-release.apk"
+      ]
+    },
+    {
+      "arch": "arm64-v8a",
+      "name": "qinghe-timetable-2.1.1-arm64-v8a-release.apk",
+      "fileSize": 47430786,
+      "sha256": "ab5351d069e82654a8ebb9f597ee9139fd6401919865f649b87bb93444dd72fd",
+      "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-arm64-v8a-release.apk",
+      "primary": false,
+      "mirrorUrls": [
+        "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-arm64-v8a-release.apk",
+        "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-arm64-v8a-release.apk"
+      ]
+    },
+    {
+      "arch": "armeabi-v7a",
+      "name": "qinghe-timetable-2.1.1-armeabi-v7a-release.apk",
+      "fileSize": 40056568,
+      "sha256": "beaa14a19ce880e859cc802e487bea9d600cb66bef90fa73eb3e63a3e2e7f359",
+      "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-armeabi-v7a-release.apk",
+      "primary": false,
+      "mirrorUrls": [
+        "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-armeabi-v7a-release.apk",
+        "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-armeabi-v7a-release.apk"
+      ]
+    },
+    {
+      "arch": "x86_64",
+      "name": "qinghe-timetable-2.1.1-x86_64-release.apk",
+      "fileSize": 50429047,
+      "sha256": "129adec1a11072e920483eadc472dabe3f5fb74f1ebfc5462ca951f5e04e7919",
+      "downloadUrl": "https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-x86_64-release.apk",
+      "primary": false,
+      "mirrorUrls": [
+        "https://v6.gh-proxy.org/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-x86_64-release.apk",
+        "https://gh-proxy.com/https://github.com/Guitu4312/hulitong/releases/download/v2.1.1%2B24/qinghe-timetable-2.1.1-x86_64-release.apk"
+      ]
+    }
+  ]
 }
